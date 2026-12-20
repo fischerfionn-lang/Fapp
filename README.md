@@ -1,0 +1,19 @@
+# Fapp (Family-Application)
+
+An application which trys to help organising timetbales, dates time and stuff for families (idea by my mom)
+
+## Features
+ so far none :(
+
+ 
+## Planed features
+- Timetable (imported by Edupage)
+- calender
+
+
+## used technologie
+- HTML5
+- JavaScript (so far unused)
+- CSS (so far unused)
+
+if you have ideas yourself do not heesatate and let me know :)

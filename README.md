@@ -5,6 +5,8 @@ An application which trys to help organising timetbales, dates time and stuff fo
 ## Features
  so far none :(
 
+ if you have ideas yourself do not heesatate and let me know :)
+
  
 ## Planed features
 - Timetable (imported by Edupage)
@@ -15,5 +17,3 @@ An application which trys to help organising timetbales, dates time and stuff fo
 - HTML5
 - JavaScript (so far unused)
 - CSS (so far unused)
-
-if you have ideas yourself do not heesatate and let me know :)
